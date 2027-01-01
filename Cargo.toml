@@ -1,0 +1,21 @@
+[package]
+name = "nmea-rot"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.77"
+license = "MIT OR Apache-2.0"
+description = "Lift NMEA 0183 ROT rate-of-turn sentences into integer facts with source identity."
+readme = "README.md"
+repository = "https://github.com/SuperInstance/nmea-rot"
+homepage = "https://github.com/SuperInstance/nmea-rot"
+keywords = ["nmea", "facts", "parser"]
+categories = ["parser-implementations"]
+
+[lib]
+name = "nmea_rot"
+path = "src/lib.rs"
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
